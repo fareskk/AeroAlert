@@ -287,7 +287,6 @@ app.whenReady().then(() => {
     } catch {}
   }
 
-  app.setAppUserModelId('com.aeroalert.app');
   loadStoredConfig();
   createWindow();
 
