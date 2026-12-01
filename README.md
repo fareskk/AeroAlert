@@ -14,9 +14,13 @@ Have you ever been sitting at your desk, heard an aircraft roaring overhead, and
 
 ## Download & Quick Start
 
-1. Head over to the **[Releases](https://github.com/fareskk/AeroAlert/releases)** page.
-2. Under **Assets**, download the latest `.exe` file.
-3. Launch it, choose your location on the map, set your alert radius (e.g. 5 km), and click **Apply & Monitor**.
+Head over to the **[Releases](https://github.com/fareskk/AeroAlert/releases/latest)** page and grab the right file for your OS:
+
+- **Windows** — [`Aero-0.2.9-win-x64.exe`](https://github.com/fareskk/AeroAlert/releases/latest): installer with a Start Menu shortcut. Prefer no install? Grab [`Aero-0.2.9-win-portable-x64.exe`](https://github.com/fareskk/AeroAlert/releases/latest) instead and just run it.
+- **macOS** — [`Aero-0.2.9-mac-arm64.dmg`](https://github.com/fareskk/AeroAlert/releases/latest): open it and drag AeroAlert into Applications.
+- **Linux** — [`Aero-0.2.9-lin-x64.deb`](https://github.com/fareskk/AeroAlert/releases/latest): install with `sudo dpkg -i Aero-0.2.9-lin-x64.deb` (adds a menu entry). Prefer no install? Grab the [`.AppImage`](https://github.com/fareskk/AeroAlert/releases/latest) instead, `chmod +x` it, and run it directly.
+
+Then launch it, choose your location on the map, set your alert radius (e.g. 5 km), and click **Apply & Monitor**.
 
 > ⚠️ **Note for Windows users**: Because AeroAlert is an open-source hobby project without a paid Code Signing certificate, Windows SmartScreen may show a warning on first launch. Simply click **"More info"** → **"Run anyway"**.
 
@@ -33,7 +37,7 @@ Have you ever been sitting at your desk, heard an aircraft roaring overhead, and
 -  **In-Cabin Chime Alert**: Plays an airline cabin chime (the classic *ding-dong* cabin crew announcement chime) whenever a flight enters your airspace, complete with a one-click mute toggle for quiet focus hours.
 -  **First-Seen Timestamps**: See the exact minute an aircraft entered your perimeter directly in the app list.
 -  **Zero Setup & Free APIs**: Powered by community ADS-B networks (`adsb.lol` with fallback to `airplanes.live`). No API keys, no subscriptions, and no tracking accounts required.
--  **100% Portable**: No installer wizard cluttering your system. Just download the `.exe` and run.
+-  **Install or Go Portable**: Use the installer for a proper Start Menu / app-launcher entry, or grab the portable build if you'd rather skip installing anything.
 
 
 ---
