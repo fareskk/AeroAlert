@@ -1,10 +1,17 @@
 {
   "name": "aeroalert",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "description": "Real-time overhead aircraft tracker and desktop notification system",
-  "author": "Duarte Soares",
+  "author": {
+    "name": "Duarte Soares",
+    "email": "noreply@aeroalert.app"
+  },
   "main": "main.js",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fareskk/AeroAlert.git"
+  },
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder"
@@ -13,8 +20,29 @@
     "appId": "com.aeroalert.app",
     "productName": "AeroAlert",
     "win": {
-      "target": "portable",
+      "target": ["nsis", "portable"],
       "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "artifactName": "Aero-${version}-win-${arch}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Aero-${version}-win-portable-${arch}.${ext}"
+    },
+    "mac": {
+      "target": ["dmg", "zip"],
+      "category": "public.app-category.utilities",
+      "artifactName": "Aero-${version}-mac-${arch}.${ext}"
+    },
+    "linux": {
+      "target": ["deb", "AppImage"],
+      "icon": "assets/logo.png",
+      "category": "Utility",
+      "artifactName": "Aero-${version}-lin-${arch}.${ext}"
     },
     "files": [
       "main.js",
@@ -26,6 +54,11 @@
     ],
     "directories": {
       "output": "dist"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "fareskk",
+      "repo": "AeroAlert"
     }
   },
   "dependencies": {
